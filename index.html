@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Radar Chart Visualization</title>
+    <script src="https://d3js.org/d3.v4.min.js"></script>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 40px;
+        }
+
+        select, input[type="checkbox"] {
+            margin-right: 10px;
+            padding: 5px;
+        }
+
+        #controls {
+            margin-bottom: 20px;
+        }
+
+        #chart {
+            position: relative;
+        }
+
+        .legend rect {
+            stroke: #333;
+            stroke-width: 1px;
+        }
+
+        .legend text {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h2>Radar Chart of Category Distribution</h2>
+
+    <div id="controls">
+        <label for="partySelect">Party:</label>
+        <select id="partySelect"></select>
+
+        <label for="personSelect">Person:</label>
+        <select id="personSelect"></select>
+
+        <label for="orgSelect">Organization:</label>
+        <select id="orgSelect"></select>
+
+        <label for="sortSelect">Sort by:</label>
+        <select id="sortSelect">
+            <option value="party">Party</option>
+            <option value="person">Person</option>
+            <option value="organization">Organization</option>
+        </select>
+
+        <label>
+            <input type="checkbox" id="toggleRaw"> Show raw counts
+        </label>
+    </div>
+
+    <div id="chart"></div>
+
+    <script src="RadarChart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

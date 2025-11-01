@@ -1,0 +1,10 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    background: #f9f9f9;
+}
+
+svg {
+    display: block;
+    margin: auto;
+}
